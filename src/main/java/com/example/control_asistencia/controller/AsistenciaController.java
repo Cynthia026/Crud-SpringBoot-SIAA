@@ -24,5 +24,9 @@ public class AsistenciaController {
     public Asistencia guardar(@RequestBody Asistencia asistencia) {
         return service.createPost(asistencia);
     }
+    @PutMapping("/{id}")
+    public Asistencia actualizar(@PathVariable Long id, @RequestBody Asistencia asistencia) {
+        return service.createPut(id, asistencia);
+    }
 
 }
