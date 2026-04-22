@@ -8,6 +8,6 @@ public interface IAsistenciaServiceImp {
     Asistencia createPost(Asistencia asistencia);
     // Nuevos métodos para Put y Delete
     Asistencia createPut(Long id, Asistencia asistencia);
-    void createDelete(Long id);
+    boolean createDelete(Long id);
 }
 
